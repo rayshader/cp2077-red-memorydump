@@ -13,10 +13,19 @@ provides an interface with CET.
 - [RED4ext] v1.31.0+
 - [Redscript] 0.5.32+
 - [Cyber Engine Tweaks] 1.38.0+
+- [Red Hot Tools] 1.3.0+
+- Cyberpunk 2077 v2.5
+- [RED4ext] v1.31.0+
+- [Redscript] 0.5.32+
+- [Cyber Engine Tweaks] 1.38.0+
 - [Red Hot Tools] 1.?.?+
 
 ## Installation
 1. Install requirements:
+- [RED4ext] v1.31.0+
+- [Cyber Engine Tweaks] 1.38.0+
+- [Red Hot Tools] 1.3.0+
+- [RedSocket] 0.6.0+
 - [RED4ext] v1.31.0+
 - [Cyber Engine Tweaks] 1.38.0+
 - [Red Hot Tools] 1.?.?+
